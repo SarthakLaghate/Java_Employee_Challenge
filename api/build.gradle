@@ -1,0 +1,12 @@
+plugins {
+    id 'project-conventions'
+}
+
+dependencies {
+    implementation 'jakarta.validation:jakarta.validation-api:3.0.2'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+springBoot {
+    mainClass = 'com.reliaquest.api.ApiApplication'
+}
